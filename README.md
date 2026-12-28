@@ -6,9 +6,11 @@ Your AI tools each know a different version of your company. This is a small fol
 
 There's nothing to install. It works with any AI tool that can read files.
 
+Want the reasoning first? [Read the playbook](https://the100xcmo.com/playbooks/one-brain/).
+
 > **Keep your copy private.** This template is public. Your filled-in version will hold company information, so put it in a private repository or a shared folder with limited access.
 
-## Start in about half an hour
+## Start here
 
 1. **Make your own private copy.** On GitHub, choose **Use this template**, then **Private**. Or download the ZIP and put it in a shared folder.
 2. **Open the folder in your AI tool** (Claude Code, Codex, Cursor or similar) and say:
@@ -71,6 +73,14 @@ Before any marketing work, read AGENTS.md in <full path to this folder> and foll
 - **You want AI to know how to do marketing jobs,** such as an SEO audit or a pricing page: use Corey Haines's [marketingskills](https://github.com/coreyhaines31/marketingskills). It works well alongside this.
 - **You want a brain for the whole company,** including people, meetings and processes: use `company-brain` in his [makerskills](https://github.com/coreyhaines31/makerskills).
 - **You work alone with one AI tool:** its built-in memory may be enough.
+
+## Works well with
+
+- [One loop](https://github.com/the100xcmo/one-loop) tests one change at a time and remembers what worked. One brain tells your AI tools what you know. One loop adds what you learn.
+- [One check](https://github.com/the100xcmo/one-check) reads the same `claims.md` and catches claims you haven't approved before you publish.
+- [One watch](https://github.com/the100xcmo/one-watch) tells you when competitors change something.
+
+These three are early versions.
 
 ## Credits
 
